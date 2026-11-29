@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> DELTAModKitPlat is a fan-made expansion built on top of [DELTAModKit](https://github.com/). It is in **alpha** and carries deliberate debug content — see *Alpha state* below.
+> DELTAModKitPlat is a fan-made expansion built on top of [DELTAModKit](https://github.com/deltamodders/deltamodkit). It is in **alpha** and carries deliberate debug content — see *Alpha state* below.
 
 # DELTAModKitPlat
 
