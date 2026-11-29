@@ -63,7 +63,7 @@ Expect these to change before anything is called finished.
 
 ## Attribution
 
-All sprites and most code contained in this repository was created by Toby Fox and Royal Sciences LLC.
+All sprites and most code contained in this repository was created by Toby Fox.
 
 DELTAModKit itself is the work of its own authors; this fork builds on it and does not
 alter its licensing terms. Where those terms conflict with anything stated here, the
@@ -71,9 +71,8 @@ original terms govern.
 
 ### Non-commercial, unofficial
 
-This is a non-commercial fan project. It is not published, endorsed, or supported by
-Toby Fox, Royal Sciences LLC, or any commercial entity. It is not meant as a replacement
-for DELTARUNE and does not condone piracy — buy the game.
+This is a non-commercial fan project. It is not published or endorsed by Toby Fox. It is
+not meant as a replacement for DELTARUNE and does not condone piracy — buy the game.
 
 If you are a rights holder and want something here changed or removed, open an issue and
 it will be handled.
