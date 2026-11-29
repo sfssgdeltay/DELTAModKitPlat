@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_miniface_init_flowers",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_miniface_init_flowers",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

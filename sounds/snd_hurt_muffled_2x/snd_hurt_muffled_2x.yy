@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_hurt_muffled_2x",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.0357141,
+  "exportDir":"",
+  "name":"snd_hurt_muffled_2x",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Sounds/Platform.yy",
+  },
+  "preload":true,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_hurt_muffled_2x.wav",
+  "volume":1.0,
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_clamp_gradual",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_clamp_gradual",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

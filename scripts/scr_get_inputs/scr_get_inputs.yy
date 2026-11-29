@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_get_inputs",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_get_inputs",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

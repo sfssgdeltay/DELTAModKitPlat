@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_texscroll_ext",
+  "name":"shd_texscroll_ext",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_makemarker_fromstruct",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_makemarker_fromstruct",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

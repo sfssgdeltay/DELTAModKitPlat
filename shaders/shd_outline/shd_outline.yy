@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_outline",
+  "name":"shd_outline",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

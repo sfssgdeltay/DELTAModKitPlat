@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"c_msgvar_add",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"c_msgvar_add",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

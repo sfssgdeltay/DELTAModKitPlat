@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"motor_upper_quick_high",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.502653,
+  "exportDir":"",
+  "name":"motor_upper_quick_high",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Sounds/Platform.yy",
+  },
+  "preload":true,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"motor_upper_quick_high",
+  "volume":1.0,
+}

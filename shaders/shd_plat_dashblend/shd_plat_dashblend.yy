@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_plat_dashblend",
+  "name":"shd_plat_dashblend",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

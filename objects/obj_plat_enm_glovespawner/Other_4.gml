@@ -1,0 +1,3 @@
+if (movepattern != 5)
+{
+}

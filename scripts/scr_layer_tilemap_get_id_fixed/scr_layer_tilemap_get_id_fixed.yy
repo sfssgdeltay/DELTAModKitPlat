@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_layer_tilemap_get_id_fixed",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_layer_tilemap_get_id_fixed",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

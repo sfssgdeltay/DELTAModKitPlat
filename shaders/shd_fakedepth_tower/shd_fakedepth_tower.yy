@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_fakedepth_tower",
+  "name":"shd_fakedepth_tower",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

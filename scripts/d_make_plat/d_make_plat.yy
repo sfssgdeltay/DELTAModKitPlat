@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"d_make_plat",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"d_make_plat",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

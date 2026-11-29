@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_flowery_voiceclip_last_jarona",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.2840135,
+  "exportDir":"",
+  "name":"snd_flowery_voiceclip_last_jarona",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Sounds/Platform.yy",
+  },
+  "preload":true,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_flowery_voiceclip_last_jarona.ogg",
+  "volume":1.0,
+}

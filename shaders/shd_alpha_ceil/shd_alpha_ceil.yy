@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_alpha_ceil",
+  "name":"shd_alpha_ceil",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

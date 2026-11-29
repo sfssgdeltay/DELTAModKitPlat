@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"hexcolor",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"hexcolor",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

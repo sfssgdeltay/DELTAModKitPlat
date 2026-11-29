@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"lerpEase",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"lerpEase",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_flowery_voiceclip_leaf_it_to_me",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.5107481,
+  "exportDir":"",
+  "name":"snd_flowery_voiceclip_leaf_it_to_me",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Sounds/Platform.yy",
+  },
+  "preload":true,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_flowery_voiceclip_leaf_it_to_me.ogg",
+  "volume":1.0,
+}

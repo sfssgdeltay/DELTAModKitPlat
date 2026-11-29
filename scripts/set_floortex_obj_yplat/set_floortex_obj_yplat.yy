@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"set_floortex_obj_yplat",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"set_floortex_obj_yplat",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

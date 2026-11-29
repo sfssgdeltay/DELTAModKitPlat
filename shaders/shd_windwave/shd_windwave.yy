@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_windwave",
+  "name":"shd_windwave",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

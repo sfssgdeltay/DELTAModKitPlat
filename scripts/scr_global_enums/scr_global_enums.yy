@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_global_enums",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_global_enums",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Custom/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_linear_alpha",
+  "name":"shd_linear_alpha",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

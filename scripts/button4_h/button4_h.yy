@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"button4_h",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"button4_h",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

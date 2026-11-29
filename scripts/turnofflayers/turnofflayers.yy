@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"turnofflayers",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"turnofflayers",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

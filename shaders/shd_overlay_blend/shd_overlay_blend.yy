@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_overlay_blend",
+  "name":"shd_overlay_blend",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Shaders/Platform.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

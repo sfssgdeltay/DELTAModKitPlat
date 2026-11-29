@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"c_runcheck",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"c_runcheck",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

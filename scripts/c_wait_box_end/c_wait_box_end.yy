@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"c_wait_box_end",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"c_wait_box_end",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

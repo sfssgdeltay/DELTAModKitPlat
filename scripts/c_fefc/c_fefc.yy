@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"c_fefc",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"c_fefc",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

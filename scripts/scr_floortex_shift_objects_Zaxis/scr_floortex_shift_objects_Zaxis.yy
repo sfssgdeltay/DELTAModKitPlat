@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_floortex_shift_objects_Zaxis",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_floortex_shift_objects_Zaxis",
+  "parent":{
+    "name":"Platform",
+    "path":"folders/Custom/Scripts/Platform.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
